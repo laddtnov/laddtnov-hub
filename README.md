@@ -167,6 +167,7 @@ laddtnov-hub/
 | **Voidarium** | Experiment | Animated galaxy map with click-to-travel navigation, vanilla Canvas | [voidarium.vercel.app](https://voidarium.vercel.app/) |
 | **cyberpunk-ui** | Package | Zero-dependency neon CSS kit extracted from this site, published to npm | [npm](https://www.npmjs.com/package/@laddtnov/cyberpunk-ui) · [repo](https://github.com/laddtnov/cyberpunk-ui) |
 | **Neonflux** | Theme | Obsidian theme on the cyberpunk-ui palette, in the community catalog | [obsidian](https://community.obsidian.md/themes/neonflux) · [repo](https://github.com/laddtnov/Neonflux) |
+| **Three Units of Ink** | Game | Dystopian game about rewriting the truth — five shifts, three endings, vanilla JS | [ink.laddtnov.xyz](https://ink.laddtnov.xyz/) |
 
 ## Quick Start
 
